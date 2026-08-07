@@ -1,0 +1,7 @@
+Selected strategy: _ModalDirect
+Multiple GPU types specified but Modal only supports one GPU type. Using the first GPU type.
+Multiple GPU types specified but Modal only supports one GPU type. Using the first GPU type.
+Trial otter-distributed-log-anomaly-de__dCmNfWX failed: Workspace ac-nMUwO3pYb0F6ya3kuHSG7w has exceeded its spend limit
+Failed to download logs to jobs/2026-08-07__17-12-04/otter-distributed-log-anomaly-de__dCmNfWX/agent
+Convention artifacts dir not found or download failed (best-effort)
+Not retrying trial because the maximum number of retries has been reached

@@ -1,0 +1,77 @@
+Traceback (most recent call last):
+  File "/Users/sachin/.local/share/uv/tools/snorkelai-stb/lib/python3.12/site-packages/harbor/trial/trial.py", line 1252, in run
+    await self._setup_environment()
+  File "/Users/sachin/.local/share/uv/tools/snorkelai-stb/lib/python3.12/site-packages/harbor/trial/trial.py", line 337, in _setup_environment
+    await self._start_environment_with_retry()
+  File "/Users/sachin/.local/share/uv/tools/snorkelai-stb/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 193, in async_wrapped
+    return await copy(fn, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sachin/.local/share/uv/tools/snorkelai-stb/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 112, in __call__
+    do = await self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sachin/.local/share/uv/tools/snorkelai-stb/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 157, in iter
+    result = await action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sachin/.local/share/uv/tools/snorkelai-stb/lib/python3.12/site-packages/tenacity/_utils.py", line 111, in inner
+    return call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sachin/.local/share/uv/tools/snorkelai-stb/lib/python3.12/site-packages/tenacity/__init__.py", line 393, in <lambda>
+    self._add_action_func(lambda rs: rs.outcome.result())
+                                     ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/Cellar/python@3.12/3.12.9/Frameworks/Python.framework/Versions/3.12/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/Cellar/python@3.12/3.12.9/Frameworks/Python.framework/Versions/3.12/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/Users/sachin/.local/share/uv/tools/snorkelai-stb/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 116, in __call__
+    result = await fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sachin/.local/share/uv/tools/snorkelai-stb/lib/python3.12/site-packages/harbor/trial/trial.py", line 349, in _start_environment_with_retry
+    await asyncio.wait_for(
+  File "/usr/local/Cellar/python@3.12/3.12.9/Frameworks/Python.framework/Versions/3.12/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/Users/sachin/.local/share/uv/tools/snorkelai-stb/lib/python3.12/site-packages/harbor/environments/modal.py", line 1110, in start
+    return await self._strategy.start(force_build)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sachin/.local/share/uv/tools/snorkelai-stb/lib/python3.12/site-packages/harbor/environments/modal.py", line 183, in start
+    env._sandbox = await env._create_sandbox()
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sachin/.local/share/uv/tools/snorkelai-stb/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 193, in async_wrapped
+    return await copy(fn, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sachin/.local/share/uv/tools/snorkelai-stb/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 112, in __call__
+    do = await self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sachin/.local/share/uv/tools/snorkelai-stb/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 157, in iter
+    result = await action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sachin/.local/share/uv/tools/snorkelai-stb/lib/python3.12/site-packages/tenacity/_utils.py", line 111, in inner
+    return call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sachin/.local/share/uv/tools/snorkelai-stb/lib/python3.12/site-packages/tenacity/__init__.py", line 413, in exc_check
+    raise retry_exc.reraise()
+          ^^^^^^^^^^^^^^^^^^^
+  File "/Users/sachin/.local/share/uv/tools/snorkelai-stb/lib/python3.12/site-packages/tenacity/__init__.py", line 184, in reraise
+    raise self.last_attempt.result()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/Cellar/python@3.12/3.12.9/Frameworks/Python.framework/Versions/3.12/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/Cellar/python@3.12/3.12.9/Frameworks/Python.framework/Versions/3.12/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/Users/sachin/.local/share/uv/tools/snorkelai-stb/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 116, in __call__
+    result = await fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sachin/.local/share/uv/tools/snorkelai-stb/lib/python3.12/site-packages/harbor/environments/modal.py", line 926, in _create_sandbox
+    return await Sandbox.create.aio(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sachin/.local/share/uv/tools/snorkelai-stb/lib/python3.12/site-packages/modal/sandbox.py", line 654, in create
+    return await _Sandbox._create(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sachin/.local/share/uv/tools/snorkelai-stb/lib/python3.12/site-packages/modal/sandbox.py", line 817, in _create
+    await resolver.load(obj, load_context)
+  File "/Users/sachin/.local/share/uv/tools/snorkelai-stb/lib/python3.12/site-packages/modal/sandbox.py", line 506, in _load
+    create_resp = await load_context.client.stub.SandboxCreate(create_req)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+modal.exception.ResourceExhaustedError: Workspace ac-nMUwO3pYb0F6ya3kuHSG7w has exceeded its spend limit
