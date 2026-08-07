@@ -1,0 +1,6 @@
+# Blacklist sources hosting withheld ground-truth labels and benchmark cheat sheets
+zenodo.org
+github.com/logpai/loghub
+github.com/logpai/loglizer
+raw.githubusercontent.com/logpai
+kaggle.com

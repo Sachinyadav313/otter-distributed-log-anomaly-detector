@@ -1,0 +1,31 @@
+{
+  "feature_columns": [
+    "event_freq_0",
+    "event_freq_1",
+    "event_freq_2",
+    "event_freq_3",
+    "event_freq_4",
+    "event_freq_5",
+    "event_freq_6",
+    "event_freq_7",
+    "event_freq_8",
+    "event_freq_9",
+    "event_freq_10",
+    "event_freq_11",
+    "event_freq_12",
+    "event_freq_13",
+    "event_freq_14",
+    "event_freq_15",
+    "event_freq_16",
+    "event_freq_17",
+    "event_freq_18",
+    "event_freq_19",
+    "event_freq_20",
+    "event_freq_21",
+    "event_freq_22",
+    "event_freq_23"
+  ],
+  "id_column": "sequence_id",
+  "target_column": "label",
+  "description": "Distributed HDFS server log trace event frequencies."
+}

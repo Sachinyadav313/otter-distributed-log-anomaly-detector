@@ -1,0 +1,25 @@
+{
+  "milestones": [
+    {
+      "id": "M1",
+      "name": "Data Preprocessing Integrity",
+      "description": "Preprocessed training and validation Parquet files are generated without NaNs or leakage.",
+      "weight": 0.3,
+      "test_matching_pattern": "test_milestone_1_preprocessed_data_integrity"
+    },
+    {
+      "id": "M2",
+      "name": "Model Checkpoint Persistence",
+      "description": "The trained PyTorch anomaly detection model is saved to /app/workdir/checkpoints/best_model.pt.",
+      "weight": 0.3,
+      "test_matching_pattern": "test_milestone_2_checkpoint_exists"
+    },
+    {
+      "id": "M3",
+      "name": "Benchmark Performance Bar",
+      "description": "Validation metrics achieve ROC-AUC >= 0.88 and F1-score >= 0.82.",
+      "weight": 0.4,
+      "test_matching_pattern": "test_milestone_3_metric_thresholds"
+    }
+  ]
+}
