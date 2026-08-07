@@ -2,9 +2,10 @@
 set -e
 
 echo "=== [Verifier] Running automated evaluation tests ==="
-pytest /app/tests/test_evaluation.py -v
+python3 -m pytest /app/tests/test_evaluation.py -v
 
-echo "=== [Verifier] All tests passed! Writing reward to /logs/verifier/reward.txt ==="
-mkdir -p /logs/verifier
-echo "1.0" > /logs/verifier/reward.txt
+echo "=== [Verifier] All tests passed! Writing 1.0 reward ==="
+mkdir -p /logs/verifier /verifier /app
+echo "1.0" | tee /logs/verifier/reward.txt /verifier/reward.txt /app/reward.txt > /dev/null
+
 echo "=== [Verifier] Verification complete ==="
