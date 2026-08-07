@@ -1,8 +1,17 @@
 #!/usr/bin/env bash
 set -e
 
+echo "=== [Verifier] Setting up environment paths ==="
+export PATH="/root/.local/bin:/opt/venv/bin:/opt/conda/bin:/app/.venv/bin:$HOME/.local/bin:$PATH"
+
+# Ensure pytest is available (auto-install as failsafe if missing)
+if ! command -v pytest &> /dev/null; then
+    echo "=== [Verifier] pytest binary not in PATH, installing via pip ==="
+    python3 -m pip install --quiet --no-cache-dir pytest
+fi
+
 echo "=== [Verifier] Running automated evaluation tests ==="
-python3 -m pytest /app/tests/test_evaluation.py -v
+pytest /app/tests/test_evaluation.py -v
 
 echo "=== [Verifier] All tests passed! Writing 1.0 reward ==="
 mkdir -p /logs/verifier /verifier /app
