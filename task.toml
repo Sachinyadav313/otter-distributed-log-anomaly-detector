@@ -16,11 +16,10 @@ blacklist_file = "network_blacklist.txt"
 build_timeout_sec = 900.0
 workdir = "/app"
 os = "linux"
-cpus = 4
-memory_mb = 8192
-storage_mb = 30720
-gpus = 1
-gpu_types = ["T4", "L4", "A10G"]
+cpus = 2
+memory_mb = 4096
+storage_mb = 5120
+gpus = 0
 allow_internet = true
 
 [agent]

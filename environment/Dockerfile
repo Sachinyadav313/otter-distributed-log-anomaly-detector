@@ -18,6 +18,6 @@ RUN pip install --no-cache-dir \
     scikit-learn==1.5.1 \
     tqdm==4.66.4
 
-# 2. Install PyTorch from official high-speed PyTorch CDN
-RUN pip install --no-cache-dir --index-url https://download.pytorch.org/whl/cu121 \
-    torch==2.3.1+cu121
+# 2. Install lightweight CPU PyTorch wheel for fast local builds
+RUN pip install --no-cache-dir --index-url https://download.pytorch.org/whl/cpu \
+    torch==2.3.1+cpu

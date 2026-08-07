@@ -1,0 +1,2 @@
+Skipping image OS validation for hb__otter-distributed-log-anomaly-detector: docker inspect returned 1
+Trial otter-distributed-log-anomaly-de__YHmEU8W failed: No reward file found at jobs/2026-08-07__17-57-19/otter-distributed-log-anomaly-de__YHmEU8W/verifier/reward.txt or jobs/2026-08-07__17-57-19/otter-distributed-log-anomaly-de__YHmEU8W/verifier/reward.json
